@@ -32,6 +32,9 @@ services:
     container_name: hue
     hostname: hue
     dns: 8.8.8.8
+    # due to problems in lab MI A2- 1
+    environment:
+      - POLARS_SKIP_CPU_CHECK=1
     ports:
       - "8888:8888"
     # bind mount config (not working on all OS problems with permission)
