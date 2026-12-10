@@ -1,4 +1,4 @@
-FROM python:3.11-slim-bullseye
+FROM python:3.12-trixie
 
 RUN apt-get update && \
     apt-get install  --assume-yes --no-install-recommends --no-install-suggests \
